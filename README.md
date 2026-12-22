@@ -14,6 +14,10 @@
 | 4 | [抽出人和事](skills/build-ontology/SKILL.md) | 人物、组织、项目、事件页和索引 |
 | 5 | [每晚整理，早上问我](skills/clean-raw-data/references/daily.md) | 新增事项、到期承诺和一页晨报 |
 
+## 先看一场需求会
+
+你是 YY 科技的张三。周五前要给 XX 集团的李四发报价单，王五又改了交门店清单的时间。用 Obsidian 打开 [examples/vault](examples/vault/)，从 [INDEX](examples/vault/INDEX.md) 点到周四晨报，再点李四看报价承诺，点王五核对改期。两条路线都能回到[会上的原话](examples/vault/04%20数据/原始/聊天/需求会乙.md)。
+
 ## 第一次跑
 
 下载本仓库的 ZIP 并解压，或在准备放工具的目录运行下方命令。首次运行前先在本地筛掉敏感资料，只有获准交给模型处理的内容才能放进它能读到的目录。
